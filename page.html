@@ -853,13 +853,23 @@ a.btn.cta:hover{animation-play-state:paused}
   .about-pair div{padding:20px 0 0}
   .about-pair div+div{border-left:0;border-top:1px solid var(--line);padding:20px 0 0;margin-top:20px}
 }
+
+/* ===== Cabeçalho: nome em texto (Psi Marcela Souza | Despertar) ===== */
+.brand-text{display:inline-flex;align-items:center;gap:.55em;font-family:var(--f-display);font-weight:400;font-size:28px;line-height:1.1;color:var(--brown);white-space:nowrap;letter-spacing:.005em;transition:font-size .4s var(--ease)}
+.brand-text em{font-style:italic}
+.brand-sep{display:block;width:1px;height:1.1em;background:var(--gold)}
+.header.scrolled .brand-text{font-size:24px}
+@media (max-width:920px){ .brand-text{font-size:24px} .header.scrolled .brand-text{font-size:21px} }
+@media (max-width:720px){ .brand-text{font-size:18px;gap:.45em} .header.scrolled .brand-text{font-size:17px} }
+@media (max-width:560px){ .brand-text{flex-direction:column;align-items:flex-start;gap:3px;font-size:17px} .brand-text em{font-size:.94em} .brand-sep{display:none} .header.scrolled .brand-text{font-size:16px} }
+@media (max-width:340px){ .brand-text,.header.scrolled .brand-text{font-size:15px} }
 </style>
 
 <!-- ============ HEADER ============ -->
 <header class="header" id="topo">
   <div class="wrap header-inner">
     <a class="brand" href="#inicio" aria-label="Marcela Souza, Psicóloga — início da página">
-      <picture><source srcset="img/logo-758.webp" type="image/webp"><img src="img/logo.png" alt="Marcela Souza Psicóloga" width="758" height="286"></picture>
+      <span class="brand-text">Psi Marcela Souza<span class="brand-sep" aria-hidden="true"></span><em>Despertar</em></span>
     </a>
     <a class="btn btn-primary header-cta" href="https://psimarceladespertar.orbitpages.online/consultoria-despertar" target="_blank" rel="noopener">Consultoria Despertar</a>
   </div>
