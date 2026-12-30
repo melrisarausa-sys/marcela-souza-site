@@ -919,6 +919,10 @@ a.btn.cta:hover{animation-play-state:paused}
 .est-d{color:rgba(245,239,229,.9);font-size:15px;line-height:1.6;margin:14px 0 22px}
 .est-foot{margin-top:auto;padding-top:20px;display:flex;justify-content:space-between;align-items:baseline;gap:12px;border-top:1px solid rgba(245,239,229,.22);font-size:14.5px;color:var(--on-dark)}
 .est-foot strong{font-weight:500;font-size:14.5px;color:var(--on-dark);white-space:nowrap}
+.est-link{flex:1;display:flex;flex-direction:column;color:inherit;text-decoration:none}
+.est-step{transition:background-color .25s}
+.est-step:hover{background:rgba(245,239,229,.07)}
+.est-link:focus-visible{outline:2px solid var(--gold);outline-offset:6px}
 @media (max-width:920px){
   .est-steps{grid-template-columns:1fr}
   .est-step + .est-step{border-left:0;border-top:1px solid rgba(245,239,229,.14)}
@@ -940,6 +944,68 @@ a.btn.cta:hover{animation-play-state:paused}
 }
 @media (max-width:560px){
   .pq-list li{grid-template-columns:24px minmax(0,1fr);padding:18px 0;font-size:16px}
+}
+
+/* ===== Produtos da Esteira: Mapa, Diagnóstico 3C, Mentoria (estrutura da referência) ===== */
+.pd{background:var(--bg);color:var(--ink);padding-block:clamp(72px,9vw,128px)}
+.pd-boxed{background:var(--box)}
+.pd-dark{background:var(--brown);color:var(--on-dark)}
+.pd-top{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(40px,7vw,120px);align-items:center;margin-bottom:clamp(44px,6vw,72px)}
+.pd-rev .pd-top{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr)}
+.pd-label{display:flex;align-items:center;gap:14px;font-size:14px;font-weight:600;color:var(--brown);margin-bottom:24px}
+.pd-label::before{content:"";width:36px;height:1px;background:var(--gold)}
+.pd h2{font-family:var(--f-display);font-weight:500;font-size:clamp(32px,3.9vw,54px);line-height:1.1;color:var(--brown);margin:0 0 10px}
+.pd-tag{font-family:var(--f-display);font-style:italic;font-weight:500;font-size:21px;line-height:1.35;color:var(--gold);margin:0 0 24px}
+.pd-lead{font-size:clamp(17px,1.35vw,19px);line-height:1.7;color:var(--muted);margin:0 0 1.1em;max-width:62ch}
+.pd-photo img{display:block;width:100%;height:auto}
+.pd-facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--brown)}
+.pd-facts div{padding:22px 22px 6px 0}
+.pd-facts div+div{padding-left:22px;border-left:1px solid var(--line)}
+.pd-facts small{display:block;font-size:14px;color:var(--muted);margin-bottom:4px}
+.pd-facts b{font-family:var(--f-display);font-weight:500;font-size:clamp(20px,1.8vw,23px);line-height:1.25;color:var(--brown)}
+.pd-facts b.v{font-family:var(--f-body);font-weight:400;font-size:17px;line-height:1.5}
+.pd-duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px;margin-top:44px}
+.pd-duo div{background:var(--box);padding:28px}
+.pd-duo small{display:block;font-size:14px;color:var(--muted)}
+.pd-duo b{display:block;font-family:var(--f-display);font-weight:500;font-size:clamp(22px,2vw,25px);line-height:1.2;color:var(--brown);margin:4px 0 10px}
+.pd-duo p{margin:0;font-size:16px;color:var(--muted)}
+.pd-amostra{margin-top:44px;background:var(--bg);border:1px solid var(--line);padding:clamp(24px,3vw,40px)}
+.pd-amostra small{display:block;font-size:14px;color:var(--muted);margin-bottom:12px}
+.pd-amostra ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+.pd-amostra li{font-family:var(--f-display);font-style:italic;font-weight:500;font-size:19px;line-height:1.4;color:var(--brown)}
+.pd-amostra li span{display:block;font-family:var(--f-body);font-style:normal;font-weight:600;font-size:13px;color:var(--gold);margin-bottom:6px}
+.pd-inc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 48px;margin-top:44px}
+.pd-inc div{padding:18px 0;border-top:1px solid var(--line)}
+.pd-inc b{display:block;font-family:var(--f-display);font-weight:500;font-size:clamp(19px,1.7vw,21px);line-height:1.25;color:var(--brown);margin-bottom:4px}
+.pd-inc span{color:var(--muted);font-size:16px}
+.pd-cta{margin-top:44px;display:flex;flex-wrap:wrap;align-items:center;gap:18px 28px}
+.pd-cta p{margin:0;color:var(--muted);font-size:15px}
+.pd-btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:52px;padding:0 28px;font-family:var(--f-body);font-weight:600;font-size:15px;text-decoration:none;border:1px solid var(--brown);background:var(--brown);color:var(--bg);transition:background-color .25s,color .25s}
+.pd-btn::after{content:"→";font-weight:400}
+.pd-btn:hover{background:var(--ink)}
+.pd-btn-light{background:var(--bg);color:var(--brown);border-color:var(--bg)}
+.pd-btn-light:hover{background:var(--box)}
+.pd-btn:focus-visible{outline:2px solid var(--gold);outline-offset:4px}
+.pd-dark h2,.pd-dark .pd-inc b,.pd-dark .pd-facts b{color:var(--on-dark)}
+.pd-dark .pd-label{color:var(--box)}
+.pd-dark .pd-lead,.pd-dark .pd-inc span,.pd-dark .pd-cta p,.pd-dark .pd-facts small{color:#e6d8c3}
+.pd-dark .pd-facts{border-color:var(--gold)}
+.pd-dark .pd-facts div+div,.pd-dark .pd-inc div{border-color:rgba(245,239,229,.2)}
+@media (max-width:860px){
+  .pd-top,.pd-rev .pd-top{grid-template-columns:minmax(0,1fr)}
+  .pd-photo{order:-1}
+  .pd-facts{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .pd-facts div:nth-child(3){padding-left:0;border-left:0}
+  .pd-facts div:nth-child(n+3){border-top:1px solid var(--line);margin-top:14px}
+  .pd-dark .pd-facts div:nth-child(n+3){border-top-color:rgba(245,239,229,.2)}
+  .pd-amostra ol{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:700px){ .pd-duo,.pd-inc{grid-template-columns:minmax(0,1fr)} }
+@media (max-width:480px){
+  .pd-facts{grid-template-columns:minmax(0,1fr)}
+  .pd-facts div+div{padding-left:0;border-left:0;border-top:1px solid var(--line);margin-top:14px}
+  .pd-dark .pd-facts div+div{border-top-color:rgba(245,239,229,.2)}
+  .pd-btn{width:100%}
 }
 </style>
 
@@ -1165,27 +1231,27 @@ a.btn.cta:hover{animation-play-state:paused}
       <p class="paths-intro rv">Três etapas com a mesma base, o Método 3C. Cada uma responde a uma pergunta do seu momento. Você entra pela que faz sentido&nbsp;agora.</p>
     </div>
     <ol class="est-steps" aria-label="Esteira de serviços — Despertar">
-      <li class="est-step rv">
+      <li class="est-step rv"><a class="est-link" href="#mapa">
         <span class="est-n">01</span>
         <h3>Mapa Despertar da Presença&nbsp;Digital</h3>
         <p class="est-q">Onde estou?</p>
         <p class="est-d">O Mapa desperta. A ferramenta de leitura da sua presença digital, construída sobre o Método&nbsp;3C.</p>
         <div class="est-foot"><span>Online, com relatório e plano</span><strong>R$ 97</strong></div>
-      </li>
-      <li class="est-step rv">
+        </a></li>
+      <li class="est-step rv"><a class="est-link" href="#diagnostico">
         <span class="est-n">02</span>
         <h3>Diagnóstico 3C da Presença&nbsp;Digital</h3>
         <p class="est-q">O que meu momento atual&nbsp;revela?</p>
         <p class="est-d">O Diagnóstico esclarece. Uma sessão comigo para avaliar o relatório do seu Mapa e montar o seu plano de&nbsp;ação.</p>
         <div class="est-foot"><span>Individual</span><strong>R$ 1.500</strong></div>
-      </li>
-      <li class="est-step rv">
+        </a></li>
+      <li class="est-step rv"><a class="est-link" href="#mentoria">
         <span class="est-n">03</span>
         <h3>Mentoria Despertar no&nbsp;Digital</h3>
         <p class="est-q">Como construo e sustento essa&nbsp;transformação?</p>
         <p class="est-d">A Mentoria transforma. Desenvolvimento de competências e acompanhamento ao longo do&nbsp;processo.</p>
         <div class="est-foot"><span>Individual</span><strong>R$ 5.000</strong></div>
-      </li>
+        </a></li>
     </ol>
   </div>
 </section>
@@ -1205,6 +1271,106 @@ a.btn.cta:hover{animation-play-state:paused}
         <li class="rv"><span class="pq-mark" aria-hidden="true">✱</span><span>Não usa a sua trajetória anterior a seu&nbsp;favor.</span></li>
         <li class="rv"><span class="pq-mark" aria-hidden="true">✱</span><span>Posta quando dá, sem uma mensagem clara, e sente desconforto em falar dos seus&nbsp;serviços.</span></li>
       </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MAPA DESPERTAR ============ -->
+<section class="pd" id="mapa" aria-labelledby="mapa-title">
+  <div class="wrap">
+    <div class="pd-top">
+      <div class="pd-text rv">
+        <span class="pd-label">Para começar</span>
+        <h2 id="mapa-title">Mapa Despertar da Presença&nbsp;Digital</h2>
+        <p class="pd-tag">O Mapa desperta.</p>
+        <p class="pd-lead">Antes de pensar em estratégia ou conteúdo, vale entender a relação que você tem com a sua presença digital. O Mapa Despertar é a ferramenta de leitura da sua presença digital, construída sobre o Método 3C. Em 15 reflexões guiadas, ele mostra onde você está: sua identidade profissional, a intenção por trás do que você publica, o seu ritmo e a forma como você é percebida. No fim, você recebe um relatório personalizado com um primeiro plano de&nbsp;ação.</p>
+        <p class="pd-lead">Não existem respostas certas ou erradas. O Mapa olha para o seu momento atual, e não para o que você acha que deveria&nbsp;ser.</p>
+      </div>
+      <div class="pd-photo rv"><img src="img/marcela-masterclass.jpg" srcset="img/marcela-masterclass-480.webp 480w, img/marcela-masterclass-800.webp 800w, img/marcela-masterclass-1200.webp 1200w" sizes="(max-width:860px) calc(100vw - 40px), 500px" alt="Marcela Souza sorrindo diante do notebook, em ambiente de trabalho" width="1200" height="1200" loading="lazy" decoding="async"></div>
+    </div>
+    <div class="pd-facts rv">
+      <div><small>Formato</small><b>Online, no seu tempo</b></div>
+      <div><small>Ferramenta</small><b>15 reflexões guiadas</b></div>
+      <div><small>Você recebe</small><b>Relatório personalizado</b></div>
+      <div><small>Investimento</small><b class="v">R$ 97</b></div>
+    </div>
+    <div class="pd-duo rv">
+      <div><small>Como funciona</small><b>A ferramenta</b><p>Quinze reflexões guiadas, entre escalas, escolhas e espaços abertos, que cobrem identidade, potencialidades, escolhas de conteúdo, ritmo e percepção&nbsp;profissional.</p></div>
+      <div><small>O que você recebe</small><b>Relatório personalizado</b><p>A leitura do seu momento nas seis dimensões do Método 3C e um primeiro plano de ação. Se quiser ir além, ele é o ponto de partida do Diagnóstico&nbsp;3C.</p></div>
+    </div>
+    <div class="pd-amostra rv">
+      <small>Um pouco do que o Mapa investiga</small>
+      <ol>
+        <li><span>Identidade profissional</span>Quem é você profissionalmente, para além da sua&nbsp;formação?</li>
+        <li><span>Relação com o digital</span>Se não existisse a pressão para estar nas redes sociais, como você se relacionaria com o&nbsp;digital?</li>
+        <li><span>Impacto e relevância</span>Para além dos números, quais sinais indicariam que sua presença digital está cumprindo sua&nbsp;função?</li>
+      </ol>
+    </div>
+    <div class="pd-cta rv">
+      <a class="pd-btn" href="https://wa.me/5571988180822?text=Ol%C3%A1%2C%20Marcela!%20Quero%20fazer%20o%20Mapa%20Despertar%20da%20Presen%C3%A7a%20Digital." target="_blank" rel="noopener">Quero fazer o Mapa</a>
+      <p>Pagamento por link, no cartão em até 12x. Eu envio o link pelo&nbsp;WhatsApp.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ DIAGNÓSTICO 3C ============ -->
+<section class="pd pd-dark pd-rev" id="diagnostico" aria-labelledby="diag-title">
+  <div class="wrap">
+    <div class="pd-top">
+      <div class="pd-photo rv"><img src="img/marcela-sobre.jpg" srcset="img/marcela-sobre-480.webp 480w, img/marcela-sobre-799.webp 799w" sizes="(max-width:860px) calc(100vw - 40px), 500px" alt="Marcela Souza em pé, de terninho claro, apoiada na mesa de trabalho" width="799" height="1200" loading="lazy" decoding="async"></div>
+      <div class="pd-text rv">
+        <span class="pd-label">Individual</span>
+        <h2 id="diag-title">Diagnóstico 3C da Presença&nbsp;Digital</h2>
+        <p class="pd-tag">O Diagnóstico esclarece.</p>
+        <p class="pd-lead">Para quem fez o Mapa e quer entender o que o seu momento revela. Numa sessão comigo, a gente avalia o relatório do seu Mapa à luz das seis dimensões do Método 3C e monta juntas o seu plano de&nbsp;ação.</p>
+      </div>
+    </div>
+    <div class="pd-facts rv">
+      <div><small>Formato</small><b>Individual, online</b></div>
+      <div><small>Ponto de partida</small><b>Relatório do seu Mapa</b></div>
+      <div><small>Encontro</small><b>Uma sessão de 1h30</b></div>
+      <div><small>Investimento</small><b class="v">R$ 1.500</b></div>
+    </div>
+    <div class="pd-inc rv">
+      <div><b>Leitura prévia do seu Mapa</b><span>Eu estudo o seu relatório antes da nossa&nbsp;conversa.</span></div>
+      <div><b>Avaliação das seis dimensões</b><span>Clareza, coerência e conexão no seu momento, com análise&nbsp;individualizada.</span></div>
+      <div><b>Plano de ação por escrito</b><span>O que desenvolver primeiro e como fazer, montado na sessão. Você recebe por escrito em até 48 horas&nbsp;úteis.</span></div>
+      <div><b>Não é atendimento psicológico</b><span>É um trabalho de posicionamento e presença&nbsp;digital.</span></div>
+    </div>
+    <div class="pd-cta rv">
+      <a class="pd-btn pd-btn-light" href="https://wa.me/5571988180822?text=Ol%C3%A1%2C%20Marcela!%20Quero%20agendar%20o%20Diagn%C3%B3stico%203C%20da%20Presen%C3%A7a%20Digital." target="_blank" rel="noopener">Quero o Diagnóstico 3C</a>
+      <p>Pagamento por link, no cartão em até 12x. Reagendamento com aviso de 24&nbsp;horas.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MENTORIA DESPERTAR NO DIGITAL ============ -->
+<section class="pd pd-boxed" id="mentoria" aria-labelledby="ment-title">
+  <div class="wrap">
+    <div class="pd-top">
+      <div class="pd-text rv">
+        <span class="pd-label">Acompanhamento</span>
+        <h2 id="ment-title">Mentoria Despertar no&nbsp;Digital</h2>
+        <p class="pd-tag">A Mentoria transforma.</p>
+        <p class="pd-lead">Para quem quer construir e sustentar a transformação, e não só receber uma orientação pontual. Aplicamos o Método 3C juntas, com acompanhamento ao longo de todo o&nbsp;processo.</p>
+      </div>
+      <div class="pd-photo rv"><img src="img/marcela-identificacao.jpg" srcset="img/marcela-identificacao-480.webp 480w, img/marcela-identificacao-800.webp 800w" sizes="(max-width:860px) calc(100vw - 40px), 500px" alt="Marcela Souza sorrindo, com a mão apoiada no rosto, à mesa de trabalho" width="900" height="1200" loading="lazy" decoding="async"></div>
+    </div>
+    <div class="pd-facts rv">
+      <div><small>Formato</small><b>Individual, online</b></div>
+      <div><small>Encontros</small><b>Quinzenais, de 1 hora</b></div>
+      <div><small>Ciclo</small><b>Seis meses</b></div>
+      <div><small>Investimento</small><b class="v">R$ 5.000</b></div>
+    </div>
+    <div class="pd-inc rv">
+      <div><b>Desenvolvimento de competências</b><span>O que você precisa aprender para se posicionar com&nbsp;autonomia.</span></div>
+      <div><b>Aplicação do Método 3C</b><span>Clareza, coerência e conexão, colocadas em prática na sua presença&nbsp;digital.</span></div>
+      <div><b>Acompanhamento ao longo do&nbsp;processo</b><span>Eu acompanho de perto o que você constrói, ajusta e&nbsp;mantém.</span></div>
+      <div><b>Encontros quinzenais</b><span>Uma hora comigo a cada quinze dias, ao longo dos seis meses. Entre os encontros, suporte pelo WhatsApp em dias úteis, com resposta em até 24&nbsp;horas.</span></div>
+    </div>
+    <div class="pd-cta rv">
+      <a class="pd-btn" href="https://wa.me/5571988180822?text=Ol%C3%A1%2C%20Marcela!%20Quero%20conversar%20sobre%20a%20Mentoria%20Despertar%20no%20Digital." target="_blank" rel="noopener">Quero conversar sobre a Mentoria</a>
+      <p>Pagamento por link, no cartão em até 12x. Reagendamento de encontros com aviso de 24&nbsp;horas.</p>
     </div>
   </div>
 </section>

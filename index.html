@@ -64,6 +64,10 @@
 .est-d{color:rgba(245,239,229,.9);font-size:15px;line-height:1.6;margin:14px 0 22px}
 .est-foot{margin-top:auto;padding-top:20px;display:flex;justify-content:space-between;align-items:baseline;gap:12px;border-top:1px solid rgba(245,239,229,.22);font-size:14.5px;color:var(--on-dark)}
 .est-foot strong{font-weight:500;font-size:14.5px;color:var(--on-dark);white-space:nowrap}
+.est-link{flex:1;display:flex;flex-direction:column;color:inherit;text-decoration:none}
+.est-step{transition:background-color .25s}
+.est-step:hover{background:rgba(245,239,229,.07)}
+.est-link:focus-visible{outline:2px solid var(--gold);outline-offset:6px}
 @media (max-width:920px){
   .est-steps{grid-template-columns:1fr}
   .est-step + .est-step{border-left:0;border-top:1px solid rgba(245,239,229,.14)}
@@ -86,6 +90,68 @@
 @media (max-width:560px){
   .pq-list li{grid-template-columns:24px minmax(0,1fr);padding:18px 0;font-size:16px}
 }
+
+/* ===== Produtos da Esteira: Mapa, Diagnóstico 3C, Mentoria (estrutura da referência) ===== */
+.pd{background:var(--bg);color:var(--ink);padding-block:clamp(72px,9vw,128px)}
+.pd-boxed{background:var(--box)}
+.pd-dark{background:var(--brown);color:var(--on-dark)}
+.pd-top{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(40px,7vw,120px);align-items:center;margin-bottom:clamp(44px,6vw,72px)}
+.pd-rev .pd-top{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr)}
+.pd-label{display:flex;align-items:center;gap:14px;font-size:14px;font-weight:600;color:var(--brown);margin-bottom:24px}
+.pd-label::before{content:"";width:36px;height:1px;background:var(--gold)}
+.pd h2{font-family:var(--f-display);font-weight:500;font-size:clamp(32px,3.9vw,54px);line-height:1.1;color:var(--brown);margin:0 0 10px}
+.pd-tag{font-family:var(--f-display);font-style:italic;font-weight:500;font-size:21px;line-height:1.35;color:var(--gold);margin:0 0 24px}
+.pd-lead{font-size:clamp(17px,1.35vw,19px);line-height:1.7;color:var(--muted);margin:0 0 1.1em;max-width:62ch}
+.pd-photo img{display:block;width:100%;height:auto}
+.pd-facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--brown)}
+.pd-facts div{padding:22px 22px 6px 0}
+.pd-facts div+div{padding-left:22px;border-left:1px solid var(--line)}
+.pd-facts small{display:block;font-size:14px;color:var(--muted);margin-bottom:4px}
+.pd-facts b{font-family:var(--f-display);font-weight:500;font-size:clamp(20px,1.8vw,23px);line-height:1.25;color:var(--brown)}
+.pd-facts b.v{font-family:var(--f-body);font-weight:400;font-size:17px;line-height:1.5}
+.pd-duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px;margin-top:44px}
+.pd-duo div{background:var(--box);padding:28px}
+.pd-duo small{display:block;font-size:14px;color:var(--muted)}
+.pd-duo b{display:block;font-family:var(--f-display);font-weight:500;font-size:clamp(22px,2vw,25px);line-height:1.2;color:var(--brown);margin:4px 0 10px}
+.pd-duo p{margin:0;font-size:16px;color:var(--muted)}
+.pd-amostra{margin-top:44px;background:var(--bg);border:1px solid var(--line);padding:clamp(24px,3vw,40px)}
+.pd-amostra small{display:block;font-size:14px;color:var(--muted);margin-bottom:12px}
+.pd-amostra ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+.pd-amostra li{font-family:var(--f-display);font-style:italic;font-weight:500;font-size:19px;line-height:1.4;color:var(--brown)}
+.pd-amostra li span{display:block;font-family:var(--f-body);font-style:normal;font-weight:600;font-size:13px;color:var(--gold);margin-bottom:6px}
+.pd-inc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 48px;margin-top:44px}
+.pd-inc div{padding:18px 0;border-top:1px solid var(--line)}
+.pd-inc b{display:block;font-family:var(--f-display);font-weight:500;font-size:clamp(19px,1.7vw,21px);line-height:1.25;color:var(--brown);margin-bottom:4px}
+.pd-inc span{color:var(--muted);font-size:16px}
+.pd-cta{margin-top:44px;display:flex;flex-wrap:wrap;align-items:center;gap:18px 28px}
+.pd-cta p{margin:0;color:var(--muted);font-size:15px}
+.pd-btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:52px;padding:0 28px;font-family:var(--f-body);font-weight:600;font-size:15px;text-decoration:none;border:1px solid var(--brown);background:var(--brown);color:var(--bg);transition:background-color .25s,color .25s}
+.pd-btn::after{content:"→";font-weight:400}
+.pd-btn:hover{background:var(--ink)}
+.pd-btn-light{background:var(--bg);color:var(--brown);border-color:var(--bg)}
+.pd-btn-light:hover{background:var(--box)}
+.pd-btn:focus-visible{outline:2px solid var(--gold);outline-offset:4px}
+.pd-dark h2,.pd-dark .pd-inc b,.pd-dark .pd-facts b{color:var(--on-dark)}
+.pd-dark .pd-label{color:var(--box)}
+.pd-dark .pd-lead,.pd-dark .pd-inc span,.pd-dark .pd-cta p,.pd-dark .pd-facts small{color:#e6d8c3}
+.pd-dark .pd-facts{border-color:var(--gold)}
+.pd-dark .pd-facts div+div,.pd-dark .pd-inc div{border-color:rgba(245,239,229,.2)}
+@media (max-width:860px){
+  .pd-top,.pd-rev .pd-top{grid-template-columns:minmax(0,1fr)}
+  .pd-photo{order:-1}
+  .pd-facts{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .pd-facts div:nth-child(3){padding-left:0;border-left:0}
+  .pd-facts div:nth-child(n+3){border-top:1px solid var(--line);margin-top:14px}
+  .pd-dark .pd-facts div:nth-child(n+3){border-top-color:rgba(245,239,229,.2)}
+  .pd-amostra ol{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:700px){ .pd-duo,.pd-inc{grid-template-columns:minmax(0,1fr)} }
+@media (max-width:480px){
+  .pd-facts{grid-template-columns:minmax(0,1fr)}
+  .pd-facts div+div{padding-left:0;border-left:0;border-top:1px solid var(--line);margin-top:14px}
+  .pd-dark .pd-facts div+div{border-top-color:rgba(245,239,229,.2)}
+  .pd-btn{width:100%}
+}
 </style> </head> <body> <header class="header" id="topo"> <div class="wrap header-inner"> <a class="brand" href="#inicio" aria-label="Marcela Souza, Psicóloga — início da página"> <span class="brand-text">Psi Marcela Souza<span class="brand-sep" aria-hidden="true"></span><em>Despertar</em></span> </a> <a class="btn btn-primary header-cta" href="#consultoria">Consultoria Despertar</a> </div> </header> <main> <section class="hero" id="inicio" aria-labelledby="hero-title"> <div class="wrap hero-grid"> <div class="hero-copy"> <h1 id="hero-title"> <span class="hl-line hl-first">Sua <span class="script">presença profissional</span></span> <span class="hl-line">começa antes do que</span> <span class="hl-line"><em>você posta.</em></span> </h1> <p class="lead">Meu trabalho é ajudar profissionais a construir uma presença mais autêntica, estratégica e coerente, a partir da própria identidade, dos seus diferenciais e da maneira como desejam se posicionar profissionalmente.</p> <div class="hero-ctas"> <a class="btn cta btn-primary btn-hero" href="#consultoria">Conhecer a Consultoria Despertar</a> </div> </div> <figure class="hero-figure"> <div class="hero-art"> <picture> <source type="image/avif" srcset="img/marcela-hero-recorte-480.avif 480w, img/marcela-hero-recorte-720.avif 720w, img/marcela-hero-recorte-900.avif 900w, img/marcela-hero-recorte-1185.avif 1185w" sizes="(max-width:720px) min(100vw, 480px), 52vw"> <source type="image/webp" srcset="img/marcela-hero-recorte-480.webp 480w, img/marcela-hero-recorte-720.webp 720w, img/marcela-hero-recorte-900.webp 900w, img/marcela-hero-recorte-1185.webp 1185w" sizes="(max-width:720px) min(100vw, 480px), 52vw"> <img src="img/marcela-hero-recorte.png" alt="Marcela Souza sorrindo, sentada em uma poltrona clara, de blusa creme" width="1185" height="1294" fetchpriority="high"> </picture> </div> </figure> </div> </section> <div class="marquee" role="region" aria-label="Consultoria Despertar, Método 3C, Marca Pessoal, Posicionamento"> <div class="marquee-track"> <div class="marquee-group" aria-hidden="true"><span>Consultoria Despertar</span><i aria-hidden="true">—</i><span>Método 3C</span><i aria-hidden="true">—</i><span>Marca Pessoal</span><i aria-hidden="true">—</i><span>Posicionamento</span><i aria-hidden="true">—</i><span>Consultoria Despertar</span><i aria-hidden="true">—</i><span>Método 3C</span><i aria-hidden="true">—</i><span>Marca Pessoal</span><i aria-hidden="true">—</i><span>Posicionamento</span><i aria-hidden="true">—</i><span>Consultoria Despertar</span><i aria-hidden="true">—</i><span>Método 3C</span><i aria-hidden="true">—</i><span>Marca Pessoal</span><i aria-hidden="true">—</i><span>Posicionamento</span><i aria-hidden="true">—</i></div> <div class="marquee-group" aria-hidden="true"><span>Consultoria Despertar</span><i aria-hidden="true">—</i><span>Método 3C</span><i aria-hidden="true">—</i><span>Marca Pessoal</span><i aria-hidden="true">—</i><span>Posicionamento</span><i aria-hidden="true">—</i><span>Consultoria Despertar</span><i aria-hidden="true">—</i><span>Método 3C</span><i aria-hidden="true">—</i><span>Marca Pessoal</span><i aria-hidden="true">—</i><span>Posicionamento</span><i aria-hidden="true">—</i><span>Consultoria Despertar</span><i aria-hidden="true">—</i><span>Método 3C</span><i aria-hidden="true">—</i><span>Marca Pessoal</span><i aria-hidden="true">—</i><span>Posicionamento</span><i aria-hidden="true">—</i></div> </div> </div> <section class="ident" aria-labelledby="ident-title"> <div class="wrap"> <div class="ident-top"> <div class="photo ident-photo"> <img src="img/marcela-identificacao-2.jpg" srcset="img/marcela-identificacao-2-480.webp 480w, img/marcela-identificacao-2-800.webp 800w" sizes="(max-width:720px) calc(100vw - 40px), (max-width:920px) 40vw, 380px" alt="Marcela Souza de blazer claro, apoiada na mesa do consultório, sorrindo diante de uma estante com livros" width="900" height="1200" loading="lazy" decoding="async"> <div class="ph" aria-hidden="true"><img src="img/monograma.webp" alt="" width="84" height="84" loading="lazy" decoding="async"></div> </div> <div class="ident-head rv"> <span class="eyebrow">Talvez você se reconheça</span> <h2 id="ident-title">Você sabe que o seu trabalho tem valor. <em>Mas sua presença profissional consegue comunicar isso?</em></h2> <p>Muita gente competente vive essa distância entre o que entrega e o que as pessoas percebem. Ela tem nome, e tem caminho.</p> </div> </div> <ul class="ident-list"> <li class="rv"> <span class="mark" aria-hidden="true">→</span> <div><h3>Você tem <b>conhecimento</b>, mas não sabe como demonstrá-lo.</h3> <p>Anos de estudo e prática que, no digital, parecem do mesmo tamanho de quem acabou de começar.</p> </div> </li> <li class="rv"> <span class="mark" aria-hidden="true">→</span> <div><h3>Seu perfil ainda fala de uma <b>fase que já passou.</b></h3> <p>Você cresceu profissionalmente, mas a forma como se apresenta ficou para trás.</p> </div> </li> <li class="rv"> <span class="mark" aria-hidden="true">→</span> <div><h3>Você sente que tem <b>diferenciais</b>, mas não consegue nomeá-los.</h3> <p>E quando tenta explicar o que faz, a resposta sai parecida com a de todo mundo.</p> </div> </li> <li class="rv"> <span class="mark" aria-hidden="true">→</span> <div><h3>Na hora de produzir conteúdo, <b>trava.</b></h3> <p>Não por falta de assunto, e sim por não saber o que faz sentido comunicar.</p> </div> </li> <li class="rv"> <span class="mark" aria-hidden="true">→</span> <div><h3>As fórmulas prontas parecem <b>um personagem</b> que não é você.</h3> <p>Você testa o que funciona para outros e sai com a sensação de estar se comparando o tempo todo.</p> </div> </li> <li class="rv"> <span class="mark" aria-hidden="true">→</span> <div><h3>Sua experiência não está virando <b>percepção de valor.</b></h3> <p>Quem chega até você ainda não enxerga tudo o que existe por trás do seu trabalho.</p> </div> </li> </ul> <p class="ident-close rv">Nada disso significa que falta algo em você. Normalmente, falta clareza sobre o que você já tem.</p> </div> </section> <section class="shift on-dark" aria-labelledby="shift-title"> <div class="wrap"> <span class="eyebrow rv">Uma outra forma de olhar</span> <h2 id="shift-title" class="rv">Marca Pessoal não começa <em>no feed.</em></h2> <div class="shift-body"> <div class="rv"> <p>Frequência, Reels, tendências e algoritmo têm seu lugar. Mas nenhum deles responde as perguntas que vêm antes: <strong>quem você é, qual é o valor do seu trabalho, como deseja ser percebido e para quem deseja comunicar.</strong></p> <p>Conteúdo é expressão. Quando a base está clara, postar deixa de ser um esforço de adivinhação e passa a ser consequência.</p> </div> <div class="rv"> <ol class="layers" aria-label="A ordem de construção de uma presença profissional"> <li><span class="word">Identidade</span><span class="note">quem você é</span></li> <li><span class="word">Clareza</span><span class="note">o que você quer comunicar</span></li> <li><span class="word">Posicionamento</span><span class="note">como deseja ser percebido</span></li> <li class="last"><span class="word">Conteúdo</span><span class="note">a expressão de tudo isso</span></li> </ol> <p class="layers-cap">O conteúdo é a última camada, e não a primeira.</p> </div> </div> </div> </section> <section class="meet" aria-labelledby="meet-title"> <div class="wrap"> <div class="meet-head rv"> <span class="eyebrow">A abordagem</span> <h2 id="meet-title">Dois olhares que raramente se encontram, <em>trabalhando juntos na sua marca.</em></h2> </div> <div class="venn rv" role="group" aria-label="Psicologia e Estratégia se encontram"> <div class="circle psi"> <h3>Psicologia</h3> <ul> <li>comportamento</li> <li>identidade</li> <li>relações</li> <li>percepção</li> <li>escuta</li> </ul> </div> <div class="circle est"> <h3>Estratégia</h3> <ul> <li>estrutura</li> <li>método</li> <li>posicionamento</li> <li>direção</li> <li>comunicação</li> </ul> </div> </div> <div class="meet-foot rv"> <span class="eyebrow meet-label" aria-hidden="true">o encontro</span> <p>Uma Marca Pessoal com direção e método, <em>sem perder a dimensão humana</em> de quem está por trás dela.</p> </div> </div> </section> <section class="method" id="metodo" aria-labelledby="metodo-title"> <div class="wrap"> <div class="method-head"> <div class="rv"> <p class="bridge">É desse encontro que nasce a forma como estruturo o meu trabalho.</p> <h2 id="metodo-title">Método 3C</h2> </div> <p class="rv">Três movimentos em sequência. Cada um prepara o próximo: sem clareza não há coerência, e sem coerência a conexão não se sustenta.</p> </div> <div class="track"> <div class="track-line" aria-hidden="true"><i></i></div> <article class="step step-1 rv"> <div class="step-node"><span class="c" aria-hidden="true">C</span><span class="step-arrow" aria-hidden="true">→</span></div> <span class="n">01</span> <h3>Clareza</h3> <p class="q">“O que eu quero comunicar?”</p> <p>Entender quem você é profissionalmente, reconhecer seus diferenciais, definir seus objetivos e a percepção que deseja construir.</p> </article> <article class="step step-2 rv"> <div class="step-node"><span class="c" aria-hidden="true">C</span><span class="step-arrow" aria-hidden="true">→</span></div> <span class="n">02</span> <h3>Coerência</h3> <p class="q">“O quanto isso é verdadeiro e coerente comigo?”</p> <p>Alinhar identidade e discurso, o que você pensa, fala e apresenta, para que sua presença represente de fato quem você é.</p> </article> <article class="step step-3 rv"> <div class="step-node"><span class="c" aria-hidden="true">C</span></div> <span class="n">03</span> <h3>Conexão</h3> <p class="q">“Como isso chega e ressoa no outro?”</p> <p>Olhar para como a mensagem é recebida: identificação, interesse, confiança e a construção de relacionamento com o público certo.</p> </article> </div> </div> <div class="marquee marquee-dark" role="region" aria-label="Clareza, Coerência, Conexão"> <div class="marquee-track"> <div class="marquee-group" aria-hidden="true"><span>Clareza</span><i aria-hidden="true">—</i><span>Coerência</span><i aria-hidden="true">—</i><span>Conexão</span><i aria-hidden="true">—</i><span>Clareza</span><i aria-hidden="true">—</i><span>Coerência</span><i aria-hidden="true">—</i><span>Conexão</span><i aria-hidden="true">—</i><span>Clareza</span><i aria-hidden="true">—</i><span>Coerência</span><i aria-hidden="true">—</i><span>Conexão</span><i aria-hidden="true">—</i><span>Clareza</span><i aria-hidden="true">—</i><span>Coerência</span><i aria-hidden="true">—</i><span>Conexão</span><i aria-hidden="true">—</i></div> <div class="marquee-group" aria-hidden="true"><span>Clareza</span><i aria-hidden="true">—</i><span>Coerência</span><i aria-hidden="true">—</i><span>Conexão</span><i aria-hidden="true">—</i><span>Clareza</span><i aria-hidden="true">—</i><span>Coerência</span><i aria-hidden="true">—</i><span>Conexão</span><i aria-hidden="true">—</i><span>Clareza</span><i aria-hidden="true">—</i><span>Coerência</span><i aria-hidden="true">—</i><span>Conexão</span><i aria-hidden="true">—</i><span>Clareza</span><i aria-hidden="true">—</i><span>Coerência</span><i aria-hidden="true">—</i><span>Conexão</span><i aria-hidden="true">—</i></div> </div> </div> </section> <section class="paths" id="solucoes" aria-labelledby="paths-title">
   <div class="wrap">
     <div class="paths-grid">
@@ -96,27 +162,27 @@
       <p class="paths-intro rv">Três etapas com a mesma base, o Método 3C. Cada uma responde a uma pergunta do seu momento. Você entra pela que faz sentido&nbsp;agora.</p>
     </div>
     <ol class="est-steps" aria-label="Esteira de serviços — Despertar">
-      <li class="est-step rv">
+      <li class="est-step rv"><a class="est-link" href="#mapa">
         <span class="est-n">01</span>
         <h3>Mapa Despertar da Presença&nbsp;Digital</h3>
         <p class="est-q">Onde estou?</p>
         <p class="est-d">O Mapa desperta. A ferramenta de leitura da sua presença digital, construída sobre o Método&nbsp;3C.</p>
         <div class="est-foot"><span>Online, com relatório e plano</span><strong>R$ 97</strong></div>
-      </li>
-      <li class="est-step rv">
+        </a></li>
+      <li class="est-step rv"><a class="est-link" href="#diagnostico">
         <span class="est-n">02</span>
         <h3>Diagnóstico 3C da Presença&nbsp;Digital</h3>
         <p class="est-q">O que meu momento atual&nbsp;revela?</p>
         <p class="est-d">O Diagnóstico esclarece. Uma sessão comigo para avaliar o relatório do seu Mapa e montar o seu plano de&nbsp;ação.</p>
         <div class="est-foot"><span>Individual</span><strong>R$ 1.500</strong></div>
-      </li>
-      <li class="est-step rv">
+        </a></li>
+      <li class="est-step rv"><a class="est-link" href="#mentoria">
         <span class="est-n">03</span>
         <h3>Mentoria Despertar no&nbsp;Digital</h3>
         <p class="est-q">Como construo e sustento essa&nbsp;transformação?</p>
         <p class="est-d">A Mentoria transforma. Desenvolvimento de competências e acompanhamento ao longo do&nbsp;processo.</p>
         <div class="est-foot"><span>Individual</span><strong>R$ 5.000</strong></div>
-      </li>
+        </a></li>
     </ol>
   </div>
 </section>
@@ -136,6 +202,106 @@
         <li class="rv"><span class="pq-mark" aria-hidden="true">✱</span><span>Não usa a sua trajetória anterior a seu&nbsp;favor.</span></li>
         <li class="rv"><span class="pq-mark" aria-hidden="true">✱</span><span>Posta quando dá, sem uma mensagem clara, e sente desconforto em falar dos seus&nbsp;serviços.</span></li>
       </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MAPA DESPERTAR ============ -->
+<section class="pd" id="mapa" aria-labelledby="mapa-title">
+  <div class="wrap">
+    <div class="pd-top">
+      <div class="pd-text rv">
+        <span class="pd-label">Para começar</span>
+        <h2 id="mapa-title">Mapa Despertar da Presença&nbsp;Digital</h2>
+        <p class="pd-tag">O Mapa desperta.</p>
+        <p class="pd-lead">Antes de pensar em estratégia ou conteúdo, vale entender a relação que você tem com a sua presença digital. O Mapa Despertar é a ferramenta de leitura da sua presença digital, construída sobre o Método 3C. Em 15 reflexões guiadas, ele mostra onde você está: sua identidade profissional, a intenção por trás do que você publica, o seu ritmo e a forma como você é percebida. No fim, você recebe um relatório personalizado com um primeiro plano de&nbsp;ação.</p>
+        <p class="pd-lead">Não existem respostas certas ou erradas. O Mapa olha para o seu momento atual, e não para o que você acha que deveria&nbsp;ser.</p>
+      </div>
+      <div class="pd-photo rv"><img src="img/marcela-masterclass.jpg" srcset="img/marcela-masterclass-480.webp 480w, img/marcela-masterclass-800.webp 800w, img/marcela-masterclass-1200.webp 1200w" sizes="(max-width:860px) calc(100vw - 40px), 500px" alt="Marcela Souza sorrindo diante do notebook, em ambiente de trabalho" width="1200" height="1200" loading="lazy" decoding="async"></div>
+    </div>
+    <div class="pd-facts rv">
+      <div><small>Formato</small><b>Online, no seu tempo</b></div>
+      <div><small>Ferramenta</small><b>15 reflexões guiadas</b></div>
+      <div><small>Você recebe</small><b>Relatório personalizado</b></div>
+      <div><small>Investimento</small><b class="v">R$ 97</b></div>
+    </div>
+    <div class="pd-duo rv">
+      <div><small>Como funciona</small><b>A ferramenta</b><p>Quinze reflexões guiadas, entre escalas, escolhas e espaços abertos, que cobrem identidade, potencialidades, escolhas de conteúdo, ritmo e percepção&nbsp;profissional.</p></div>
+      <div><small>O que você recebe</small><b>Relatório personalizado</b><p>A leitura do seu momento nas seis dimensões do Método 3C e um primeiro plano de ação. Se quiser ir além, ele é o ponto de partida do Diagnóstico&nbsp;3C.</p></div>
+    </div>
+    <div class="pd-amostra rv">
+      <small>Um pouco do que o Mapa investiga</small>
+      <ol>
+        <li><span>Identidade profissional</span>Quem é você profissionalmente, para além da sua&nbsp;formação?</li>
+        <li><span>Relação com o digital</span>Se não existisse a pressão para estar nas redes sociais, como você se relacionaria com o&nbsp;digital?</li>
+        <li><span>Impacto e relevância</span>Para além dos números, quais sinais indicariam que sua presença digital está cumprindo sua&nbsp;função?</li>
+      </ol>
+    </div>
+    <div class="pd-cta rv">
+      <a class="pd-btn" href="https://wa.me/5571988180822?text=Ol%C3%A1%2C%20Marcela!%20Quero%20fazer%20o%20Mapa%20Despertar%20da%20Presen%C3%A7a%20Digital." target="_blank" rel="noopener">Quero fazer o Mapa</a>
+      <p>Pagamento por link, no cartão em até 12x. Eu envio o link pelo&nbsp;WhatsApp.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ DIAGNÓSTICO 3C ============ -->
+<section class="pd pd-dark pd-rev" id="diagnostico" aria-labelledby="diag-title">
+  <div class="wrap">
+    <div class="pd-top">
+      <div class="pd-photo rv"><img src="img/marcela-sobre.jpg" srcset="img/marcela-sobre-480.webp 480w, img/marcela-sobre-799.webp 799w" sizes="(max-width:860px) calc(100vw - 40px), 500px" alt="Marcela Souza em pé, de terninho claro, apoiada na mesa de trabalho" width="799" height="1200" loading="lazy" decoding="async"></div>
+      <div class="pd-text rv">
+        <span class="pd-label">Individual</span>
+        <h2 id="diag-title">Diagnóstico 3C da Presença&nbsp;Digital</h2>
+        <p class="pd-tag">O Diagnóstico esclarece.</p>
+        <p class="pd-lead">Para quem fez o Mapa e quer entender o que o seu momento revela. Numa sessão comigo, a gente avalia o relatório do seu Mapa à luz das seis dimensões do Método 3C e monta juntas o seu plano de&nbsp;ação.</p>
+      </div>
+    </div>
+    <div class="pd-facts rv">
+      <div><small>Formato</small><b>Individual, online</b></div>
+      <div><small>Ponto de partida</small><b>Relatório do seu Mapa</b></div>
+      <div><small>Encontro</small><b>Uma sessão de 1h30</b></div>
+      <div><small>Investimento</small><b class="v">R$ 1.500</b></div>
+    </div>
+    <div class="pd-inc rv">
+      <div><b>Leitura prévia do seu Mapa</b><span>Eu estudo o seu relatório antes da nossa&nbsp;conversa.</span></div>
+      <div><b>Avaliação das seis dimensões</b><span>Clareza, coerência e conexão no seu momento, com análise&nbsp;individualizada.</span></div>
+      <div><b>Plano de ação por escrito</b><span>O que desenvolver primeiro e como fazer, montado na sessão. Você recebe por escrito em até 48 horas&nbsp;úteis.</span></div>
+      <div><b>Não é atendimento psicológico</b><span>É um trabalho de posicionamento e presença&nbsp;digital.</span></div>
+    </div>
+    <div class="pd-cta rv">
+      <a class="pd-btn pd-btn-light" href="https://wa.me/5571988180822?text=Ol%C3%A1%2C%20Marcela!%20Quero%20agendar%20o%20Diagn%C3%B3stico%203C%20da%20Presen%C3%A7a%20Digital." target="_blank" rel="noopener">Quero o Diagnóstico 3C</a>
+      <p>Pagamento por link, no cartão em até 12x. Reagendamento com aviso de 24&nbsp;horas.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MENTORIA DESPERTAR NO DIGITAL ============ -->
+<section class="pd pd-boxed" id="mentoria" aria-labelledby="ment-title">
+  <div class="wrap">
+    <div class="pd-top">
+      <div class="pd-text rv">
+        <span class="pd-label">Acompanhamento</span>
+        <h2 id="ment-title">Mentoria Despertar no&nbsp;Digital</h2>
+        <p class="pd-tag">A Mentoria transforma.</p>
+        <p class="pd-lead">Para quem quer construir e sustentar a transformação, e não só receber uma orientação pontual. Aplicamos o Método 3C juntas, com acompanhamento ao longo de todo o&nbsp;processo.</p>
+      </div>
+      <div class="pd-photo rv"><img src="img/marcela-identificacao.jpg" srcset="img/marcela-identificacao-480.webp 480w, img/marcela-identificacao-800.webp 800w" sizes="(max-width:860px) calc(100vw - 40px), 500px" alt="Marcela Souza sorrindo, com a mão apoiada no rosto, à mesa de trabalho" width="900" height="1200" loading="lazy" decoding="async"></div>
+    </div>
+    <div class="pd-facts rv">
+      <div><small>Formato</small><b>Individual, online</b></div>
+      <div><small>Encontros</small><b>Quinzenais, de 1 hora</b></div>
+      <div><small>Ciclo</small><b>Seis meses</b></div>
+      <div><small>Investimento</small><b class="v">R$ 5.000</b></div>
+    </div>
+    <div class="pd-inc rv">
+      <div><b>Desenvolvimento de competências</b><span>O que você precisa aprender para se posicionar com&nbsp;autonomia.</span></div>
+      <div><b>Aplicação do Método 3C</b><span>Clareza, coerência e conexão, colocadas em prática na sua presença&nbsp;digital.</span></div>
+      <div><b>Acompanhamento ao longo do&nbsp;processo</b><span>Eu acompanho de perto o que você constrói, ajusta e&nbsp;mantém.</span></div>
+      <div><b>Encontros quinzenais</b><span>Uma hora comigo a cada quinze dias, ao longo dos seis meses. Entre os encontros, suporte pelo WhatsApp em dias úteis, com resposta em até 24&nbsp;horas.</span></div>
+    </div>
+    <div class="pd-cta rv">
+      <a class="pd-btn" href="https://wa.me/5571988180822?text=Ol%C3%A1%2C%20Marcela!%20Quero%20conversar%20sobre%20a%20Mentoria%20Despertar%20no%20Digital." target="_blank" rel="noopener">Quero conversar sobre a Mentoria</a>
+      <p>Pagamento por link, no cartão em até 12x. Reagendamento de encontros com aviso de 24&nbsp;horas.</p>
     </div>
   </div>
 </section> <section class="consult" id="consultoria" aria-labelledby="consult-title"> <div class="wrap consult-wrap"> <div class="consult-card"> <div class="consult-top"> <div class="photo consult-photo rv"> <img src="img/marcela-consultoria.jpg" srcset="img/marcela-consultoria-480.webp 480w, img/marcela-consultoria-800.webp 800w" sizes="(max-width:720px) 100vw, (max-width:1080px) 50vw, 500px" alt="Marcela Souza sorrindo à mesa de trabalho, com notebook, diante de uma estante com livros de psicologia" width="900" height="1200" loading="lazy" decoding="async"> <div class="ph" aria-hidden="true"><img src="img/monograma.webp" alt="" width="84" height="84" loading="lazy" decoding="async">Foto da Marcela · Consultoria</div> </div> <div class="consult-intro"> <span class="badge rv">Serviço principal · Individual</span> <h2 id="consult-title" class="rv"><span>Consultoria</span> Despertar</h2> <p class="consult-def rv">Uma imersão estratégica em duas sessões para construir uma presença digital mais clara, coerente e sustentável.</p> <p class="lead rv">A partir do <b>Método 3C (Clareza, Coerência e Conexão)</b>, conduzo um processo personalizado de Marca Pessoal, posicionamento e comunicação, com escuta, método e olhar psicológico.</p> <p class="lead rv">O foco está na leitura da identidade e dos bloqueios que podem interferir na forma como você se mostra no digital.</p> <p class="not-therapy rv">Não se trata de psicoterapia.</p> </div> </div> <div class="journey"> <div class="journey-head rv"> <h3>O percurso da Consultoria</h3> <p>Online · via Zoom</p> </div> <ol> <li class="rv"> <span class="when">Antes</span> <h4>Conversa de Descoberta</h4> <p>Cerca de 30 minutos, gratuita e sem compromisso, para entender seu momento e ver se a Consultoria faz sentido.</p> </li> <li class="key rv"> <span class="when">Sessão 1</span> <h4>Imersão estratégica</h4> <p>90 minutos, gravada. Presença atual, trajetória, objetivos, dores e diferenciais.</p> </li> <li class="key rv"> <span class="when">Sessão 2</span> <h4>Método 3C no seu caso</h4> <p>90 minutos, gravada. Posicionamento, dificuldades de comunicação e bloqueios estratégicos.</p> </li> <li class="key rv"> <span class="when">Entrega</span> <h4>Mapa Estratégico personalizado</h4> <p>PDF de 10 a 12 páginas, com diagnóstico, pilares de conteúdo, bio, CTAs e plano de ação de 90 dias.</p> </li> <li class="rv"> <span class="when">Entre sessões</span> <h4>Suporte pelo WhatsApp</h4> <p>Para dúvidas pontuais e pequenos ajustes enquanto você aplica o plano.</p> </li> <li class="rv"> <span class="when">30 dias depois</span> <h4>Sessão de Follow-up</h4> <p>Cerca de 1 hora para revisar o que foi aplicado, observar avanços e ajustar a rota.</p> </li> </ol> <div class="consult-cta rv"> <p>Profundidade, personalização e método, aplicados à sua história profissional.</p> <a class="btn cta btn-primary" href="https://psimarceladespertar.orbitpages.online/consultoria-despertar" target="_blank" rel="noopener">Conhecer a Consultoria Despertar</a> </div> </div> </div> </div> </section> <section class="master on-dark" id="masterclass" aria-labelledby="master-title"> <div class="wrap master-grid"> <div class="rv"> <a class="pill" href="https://psimarceladespertar.orbitpages.online" target="_blank" rel="noopener"><i aria-hidden="true"></i>Gratuita e ao vivo</a> <h2 id="master-title">Masterclass Presença no Digital</h2> <p class="master-quote">Sua presença no digital não começa no que você posta. <em>Começa no quanto você se conhece.</em></p> <p class="master-text">Um encontro para profissionais de diferentes áreas que utilizam as redes sociais como ferramenta de trabalho e querem compreender melhor seu posicionamento, sua comunicação e a forma como se apresentam no digital. Tudo isso a partir do autoconhecimento e do Método 3C.</p> <p class="master-text">Uma oportunidade de conhecer, na prática, um pouco do meu olhar e da forma como conduzo esse trabalho.</p> </div> <aside class="master-aside rv" aria-label="Formato da Masterclass"> <div class="photo master-photo"> <img src="img/marcela-masterclass-2.jpg" srcset="img/marcela-masterclass-2-480.webp 480w, img/marcela-masterclass-2-800.webp 800w, img/marcela-masterclass-2-1024.webp 1024w" sizes="(max-width:920px) min(100vw, 560px), 540px" alt="Marcela Souza sentada em poltrona, sorrindo, com notebook e livros de psicologia ao fundo" width="1024" height="1280" loading="lazy" decoding="async"> <div class="ph" aria-hidden="true"><img src="img/monograma.webp" alt="" width="84" height="84" loading="lazy" decoding="async"></div> </div> <div class="master-how"> <h3>Como funciona</h3> <ul class="facts"> <li><span>Formato</span><span>Online, ao vivo</span></li> <li><span>Plataforma</span><span>Zoom</span></li> <li><span>Duração</span><span>Cerca de 2 horas</span></li> <li><span>Investimento</span><span>Gratuita</span></li> </ul> <ul class="topics-list" aria-label="O que a Masterclass aborda"> <li>Construir presença digital</li> <li>Autoconhecimento e comunicação</li> <li>Clareza, Coerência e Conexão</li> <li>Exercício guiado</li> <li>Perguntas e respostas ao vivo</li> </ul> <a class="btn cta btn-primary" href="https://psimarceladespertar.orbitpages.online" target="_blank" rel="noopener">Conhecer a Masterclass</a> </div> </aside> </div> </section> <section class="roles" aria-labelledby="roles-title"> <div class="wrap"> <div class="roles-head rv"> <span class="eyebrow">Qual faz sentido agora</span> <h2 id="roles-title">Duas experiências, dois papéis diferentes.</h2> </div> <div class="roles-grid rv"> <div class="role"> <h3>Consultoria Despertar</h3> <p class="kind">Para ir fundo no seu caso</p> <div class="role-marquee" role="img" aria-label="Individual, Personalizada, Profunda, Plano estratégico"><div class="rm-track"><ul class="rm-group" aria-hidden="true"><li>Individual</li><li>Personalizada</li><li>Profunda</li><li>Plano estratégico</li><li>Individual</li><li>Personalizada</li><li>Profunda</li><li>Plano estratégico</li></ul><ul class="rm-group" aria-hidden="true"><li>Individual</li><li>Personalizada</li><li>Profunda</li><li>Plano estratégico</li><li>Individual</li><li>Personalizada</li><li>Profunda</li><li>Plano estratégico</li></ul></div></div> <p>O Método 3C aplicado à sua trajetória, com diagnóstico, direção e um plano de ação para os próximos 90 dias.</p> </div> <div class="divider" aria-hidden="true"></div> <div class="role"> <h3>Masterclass Presença no Digital</h3> <p class="kind">Para começar a olhar diferente</p> <div class="role-marquee rm-reverse" role="img" aria-label="Coletiva, Gratuita, Introdutória, Método 3C"><div class="rm-track"><ul class="rm-group" aria-hidden="true"><li>Coletiva</li><li>Gratuita</li><li>Introdutória</li><li>Método 3C</li><li>Coletiva</li><li>Gratuita</li><li>Introdutória</li><li>Método 3C</li></ul><ul class="rm-group" aria-hidden="true"><li>Coletiva</li><li>Gratuita</li><li>Introdutória</li><li>Método 3C</li><li>Coletiva</li><li>Gratuita</li><li>Introdutória</li><li>Método 3C</li></ul></div></div> <p>Um primeiro contato com o método, para você passar a enxergar a própria presença a partir dessa perspectiva.</p> </div> </div> </div> </section> <section class="about" id="sobre" aria-labelledby="about-title"> <div class="wrap about-grid"> <div class="about-head"> <span class="eyebrow rv">Sobre mim</span> <h2 id="about-title" class="rv">Estratégia e comportamento humano <em>no mesmo olhar.</em></h2> </div> <div class="about-media"> <div class="photo about-photo"> <img src="img/marcela-sobre-2.jpg" srcset="img/marcela-sobre-2-480.webp 480w, img/marcela-sobre-2-800.webp 800w" sizes="(max-width:920px) calc(100vw - 40px), 460px" alt="Marcela Souza sentada, de conjunto claro, sorrindo em ambiente acolhedor" width="900" height="1200" loading="lazy" decoding="async"> <div class="ph" aria-hidden="true"><img src="img/monograma.webp" alt="" width="84" height="84" loading="lazy" decoding="async">Foto da Marcela · Sobre</div> </div> </div> <div class="about-body"> <div class="about-story rv"> <p>Sou <b>psicóloga com abordagem em Gestalt-terapia</b>, formada pela UniFTC, mentora e <b>criadora do Método 3C</b>. Antes da Psicologia, construí minha trajetória na <b>Engenharia Química</b> e também como instrutora de cursos técnicos — experiências que trouxeram uma base lógica, metodológica e estratégica para o meu trabalho.</p> <p>Ao unir essas duas trajetórias, passei a olhar para a presença profissional não apenas pela comunicação, mas também pela identidade, pelo comportamento e pelas relações.</p> <p>Foi observando profissionais competentes lidando com comparação, ansiedade para postar e a pressão de construir uma presença que nem sempre representa quem realmente são que comecei a desenvolver uma forma diferente de trabalhar a Marca Pessoal.</p> <p class="about-quote">Construir presença a partir de quem cada profissional é, unindo clareza, método, escuta e consistência, sem fórmulas prontas e sem a pressão de simplesmente aparecer mais.</p> </div> <div class="about-pair rv"> <div> <h3>Psicologia</h3> <small>CRP 03/35395</small> <p>Comportamento humano, identidade, relações e escuta.</p> </div> <div> <h3>Engenharia</h3> <small>UNIFACS · 2012</small> <p>Estrutura, método, pensamento lógico e análise.</p> </div> </div> </div> </div> </section> <section class="more" id="psicoterapia" aria-labelledby="more-title"> <div class="wrap more-grid"><div class="more-content">
