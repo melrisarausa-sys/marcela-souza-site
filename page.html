@@ -863,6 +863,9 @@ a.btn.cta:hover{animation-play-state:paused}
 @media (max-width:720px){ .brand-text{font-size:18px;gap:.45em} .header.scrolled .brand-text{font-size:17px} }
 @media (max-width:560px){ .header-cta{display:none} .brand-text,.header.scrolled .brand-text{font-size:19px} }
 @media (max-width:340px){ .brand-text,.header.scrolled .brand-text{font-size:17px} }
+/* eyebrow da esteira numa linha só no celular */
+@media (max-width:560px){ #solucoes .eyebrow{white-space:nowrap;letter-spacing:.15em;gap:10px} #solucoes .eyebrow::before{width:24px} }
+@media (max-width:360px){ #solucoes .eyebrow{font-size:10.5px;letter-spacing:.1em} }
 /* novas fotos: exibidas inteiras, sem recorte, em todas as telas (caixa no formato da própria foto) */
 .ident-top .ident-photo{height:auto;min-height:0;aspect-ratio:3/4;align-self:start}
 .about-media .about-photo{height:auto;min-height:0;padding-bottom:0;aspect-ratio:3/4}
@@ -1084,10 +1087,10 @@ a.btn.cta:hover{animation-play-state:paused}
 <section class="paths" id="solucoes" aria-labelledby="paths-title">
   <div class="wrap paths-grid">
     <div class="rv">
-      <span class="eyebrow">Formas de trabalharmos juntos.</span>
+      <span class="eyebrow">Esteira de serviços — Despertar</span>
       <h2 id="paths-title">Cada momento profissional pede <em>um tipo de caminho.</em></h2>
     </div>
-    <ul class="paths-cards rv" aria-label="Formas de trabalharmos juntos">
+    <ul class="paths-cards rv" aria-label="Esteira de serviços — Despertar">
       <li><a class="path-card" href="#consultoria"><span class="pc-go" aria-hidden="true">→</span><span class="pc-title">Consultoria Despertar</span><span class="pc-tag">Individual</span></a></li>
       <li><a class="path-card" href="#masterclass"><span class="pc-go" aria-hidden="true">→</span><span class="pc-title">Masterclass Presença no Digital</span><span class="pc-tag">Gratuita • Ao vivo</span></a></li>
       <li><a class="path-card" href="#outras"><span class="pc-go" aria-hidden="true">→</span><span class="pc-title">Mentoria e Palestras</span><span class="pc-tag">Sob consulta</span></a></li>
