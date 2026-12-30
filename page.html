@@ -924,6 +924,23 @@ a.btn.cta:hover{animation-play-state:paused}
   .est-step + .est-step{border-left:0;border-top:1px solid rgba(245,239,229,.14)}
   .paths-intro{max-width:60ch}
 }
+
+/* ===== Para quem é (logo depois da Esteira) ===== */
+.pq{background:var(--bg);padding-block:clamp(64px,7vw,104px)}
+.pq .eyebrow{text-transform:none;letter-spacing:0;font-size:14px;font-weight:500;color:var(--ink)}
+.pq-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(36px,6vw,96px);align-items:start}
+.pq-head h2{font-family:var(--f-display);font-weight:400;font-size:clamp(34px,4.2vw,58px);line-height:1.1;color:var(--ink);margin-top:clamp(28px,3.5vw,48px);max-width:15ch}
+.pq-intro{color:var(--ink);font-size:clamp(17px,1.4vw,20px);line-height:1.7;margin:0;padding-bottom:22px;border-bottom:1px solid rgba(61,40,22,.55)}
+.pq-list{list-style:none;margin:0;padding:0}
+.pq-list li{display:grid;grid-template-columns:28px minmax(0,1fr);align-items:start;padding:22px 0;border-bottom:1px solid var(--line);color:var(--ink);font-size:clamp(16px,1.25vw,17.5px);line-height:1.75}
+.pq-mark{color:var(--gold);font-size:16px;line-height:1.75}
+@media (max-width:920px){
+  .pq-grid{grid-template-columns:1fr;gap:28px}
+  .pq-head h2{margin-top:20px;max-width:18ch}
+}
+@media (max-width:560px){
+  .pq-list li{grid-template-columns:24px minmax(0,1fr);padding:18px 0;font-size:16px}
+}
 </style>
 
 <!-- ============ HEADER ============ -->
@@ -1170,6 +1187,25 @@ a.btn.cta:hover{animation-play-state:paused}
         <div class="est-foot"><span>Individual</span><strong>R$ 5.000</strong></div>
       </li>
     </ol>
+  </div>
+</section>
+
+<!-- ============ PARA QUEM É ============ -->
+<section class="pq" id="para-quem" aria-labelledby="pq-title">
+  <div class="wrap pq-grid">
+    <div class="pq-head rv">
+      <span class="eyebrow">Para quem é</span>
+      <h2 id="pq-title">Para a psicóloga que é muito boa no que faz, e ainda não é vista&nbsp;assim.</h2>
+    </div>
+    <div class="pq-body">
+      <p class="pq-intro rv">Este trabalho é para psicólogas negras com mais de 40 anos. Muitas chegaram à psicologia depois de outra carreira, como eu. Talvez você se reconheça&nbsp;aqui.</p>
+      <ul class="pq-list">
+        <li class="rv"><span class="pq-mark" aria-hidden="true">✱</span><span>Sabe que precisa estar no digital, mas não sabe o que mostrar nem por onde&nbsp;começar.</span></li>
+        <li class="rv"><span class="pq-mark" aria-hidden="true">✱</span><span>Tem dificuldade de se apresentar com segurança e de comunicar o próprio&nbsp;valor.</span></li>
+        <li class="rv"><span class="pq-mark" aria-hidden="true">✱</span><span>Não usa a sua trajetória anterior a seu&nbsp;favor.</span></li>
+        <li class="rv"><span class="pq-mark" aria-hidden="true">✱</span><span>Posta quando dá, sem uma mensagem clara, e sente desconforto em falar dos seus&nbsp;serviços.</span></li>
+      </ul>
+    </div>
   </div>
 </section>
 
