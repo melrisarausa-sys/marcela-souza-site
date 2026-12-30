@@ -902,6 +902,21 @@ a.btn.cta:hover{animation-play-state:paused}
   .fc-list a{grid-template-columns:84px minmax(0,1fr) auto;gap:10px;padding:16px 0}
   .fc-value{font-size:17px}
 }
+
+/* ===== Esteira de serviços — Despertar (3 etapas) ===== */
+.paths .paths-grid{align-items:end}
+.paths-intro{color:var(--muted);font-size:clamp(16px,1.3vw,18px);max-width:46ch;margin:0}
+.steps{list-style:none;margin:clamp(36px,4vw,56px) 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.step{display:flex;flex-direction:column;background:var(--box);border:1px solid rgba(92,62,31,.1);border-radius:14px;padding:clamp(24px,2.4vw,34px)}
+.step-n{font-family:var(--f-display);font-size:clamp(30px,2.8vw,40px);line-height:1;color:var(--gold)}
+.step h3{font-family:var(--f-display);font-weight:500;font-size:clamp(21px,1.8vw,25px);line-height:1.2;color:var(--brown);margin:18px 0 0}
+.step-q{font-family:var(--f-display);font-style:italic;font-size:clamp(17px,1.4vw,19px);line-height:1.35;color:var(--gold);margin:10px 0 0}
+.step-d{color:var(--muted);font-size:15.5px;margin:14px 0 0}
+.step-foot{margin-top:auto;padding-top:22px;display:flex;justify-content:space-between;align-items:baseline;gap:12px;border-top:1px solid var(--line);font-size:14px;color:var(--muted)}
+.step-d + .step-foot{margin-top:auto}
+.step .step-d{margin-bottom:22px}
+.step-foot strong{font-family:var(--f-display);font-weight:500;font-size:clamp(20px,1.7vw,24px);color:var(--brown);white-space:nowrap}
+@media (max-width:920px){ .steps{grid-template-columns:1fr} .paths-intro{max-width:60ch} }
 </style>
 
 <!-- ============ HEADER ============ -->
@@ -1117,16 +1132,37 @@ a.btn.cta:hover{animation-play-state:paused}
 
 <!-- ============ 06 SOLUÇÕES — introdução ============ -->
 <section class="paths" id="solucoes" aria-labelledby="paths-title">
-  <div class="wrap paths-grid">
-    <div class="rv">
-      <span class="eyebrow">Esteira de serviços — Despertar</span>
-      <h2 id="paths-title">Cada momento profissional pede <em>um tipo de caminho.</em></h2>
+  <div class="wrap">
+    <div class="paths-grid">
+      <div class="rv">
+        <span class="eyebrow">Esteira de serviços — Despertar</span>
+        <h2 id="paths-title">Cada momento profissional pede <em>um tipo de caminho.</em></h2>
+      </div>
+      <p class="paths-intro rv">Três etapas com a mesma base, o Método 3C. Cada uma responde a uma pergunta do seu momento. Você entra pela que faz sentido&nbsp;agora.</p>
     </div>
-    <ul class="paths-cards rv" aria-label="Esteira de serviços — Despertar">
-      <li><a class="path-card" href="#consultoria"><span class="pc-go" aria-hidden="true">→</span><span class="pc-title">Consultoria Despertar</span><span class="pc-tag">Individual</span></a></li>
-      <li><a class="path-card" href="#masterclass"><span class="pc-go" aria-hidden="true">→</span><span class="pc-title">Masterclass Presença no Digital</span><span class="pc-tag">Gratuita • Ao vivo</span></a></li>
-      <li><a class="path-card" href="#psicoterapia"><span class="pc-go" aria-hidden="true">→</span><span class="pc-title">Psicoterapia</span><span class="pc-tag">Individual</span></a></li>
-    </ul>
+    <ol class="steps" aria-label="Esteira de serviços — Despertar">
+      <li class="step rv">
+        <span class="step-n">01</span>
+        <h3>Mapa Despertar da Presença&nbsp;Digital</h3>
+        <p class="step-q">Onde estou?</p>
+        <p class="step-d">O Mapa desperta. A ferramenta de leitura da sua presença digital, construída sobre o Método&nbsp;3C.</p>
+        <div class="step-foot"><span>Online, com relatório e plano</span><strong>R$ 97</strong></div>
+      </li>
+      <li class="step rv">
+        <span class="step-n">02</span>
+        <h3>Diagnóstico 3C da Presença&nbsp;Digital</h3>
+        <p class="step-q">O que meu momento atual&nbsp;revela?</p>
+        <p class="step-d">O Diagnóstico esclarece. Uma sessão comigo para avaliar o relatório do seu Mapa e montar o seu plano de&nbsp;ação.</p>
+        <div class="step-foot"><span>Individual</span><strong>R$ 1.500</strong></div>
+      </li>
+      <li class="step rv">
+        <span class="step-n">03</span>
+        <h3>Mentoria Despertar no&nbsp;Digital</h3>
+        <p class="step-q">Como construo e sustento essa&nbsp;transformação?</p>
+        <p class="step-d">A Mentoria transforma. Desenvolvimento de competências e acompanhamento ao longo do&nbsp;processo.</p>
+        <div class="step-foot"><span>Individual</span><strong>R$ 5.000</strong></div>
+      </li>
+    </ol>
   </div>
 </section>
 
